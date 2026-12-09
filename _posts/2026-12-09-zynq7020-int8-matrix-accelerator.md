@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "基于 Zynq-7020 的 INT8 矩阵计算加速器设计"
-date: 2026-12-09 18:00:00 +0800
+date: 2026-12-09 00:00:00 +0800
 categories: [FPGA, Project]
 tags: [Zynq-7020, INT8, Matrix Accelerator, AXI, ARM]
 ---
@@ -14,9 +14,9 @@ tags: [Zynq-7020, INT8, Matrix Accelerator, AXI, ARM]
 
 ## 1.架构图
 
-```
+
 ![简略架构图](/assets/image/zynq7020-int8-matrix-accelerator/架构图(简略).png)
-```
+
 
 ## 2.设计目标 
 
@@ -98,9 +98,8 @@ tags: [Zynq-7020, INT8, Matrix Accelerator, AXI, ARM]
 
 ### 4.2 数据流向
 
-```
 ![数据流向架构图](/assets/image/zynq7020-int8-matrix-accelerator/架构图(数据流向).png)
-```
+
 
 
 
